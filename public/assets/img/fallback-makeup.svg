@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Makeup illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F8EDE9"/><stop offset="1" stop-color="#E8C8CC"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E3C79A"/><stop offset="1" stop-color="#B08B55"/></linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <circle cx="660" cy="170" r="225" fill="#FBF7F4" opacity=".45"/>
+  <circle cx="120" cy="890" r="255" fill="#D9A7B4" opacity=".18"/>
+  <path d="M145 930V455a255 255 0 0 1 510 0v475" fill="none" stroke="url(#gold)" stroke-width="2" opacity=".6"/>
+  <path d="M175 930V460a225 225 0 0 1 450 0v470" fill="none" stroke="#8E5572" stroke-width="1" opacity=".18"/>
+  <g fill="none" stroke="#6C3E55" stroke-width="6" opacity=".55">
+    <rect x="348" y="525" width="104" height="150" rx="10"/>
+    <path d="M348 500h104v25H348z"/>
+    <path d="M365 500v-55c0-18 12-30 35-30s35 12 35 30v55" fill="#6C3E55" fill-opacity=".12"/>
+    <path d="M330 610c30-26 110-26 140 0-30 26-110 26-140 0Z"/>
+    <path d="M400 597v26"/>
+  </g>
+  <text x="80" y="120" font-family="Manrope,Arial,sans-serif" font-size="19" letter-spacing="8" fill="#8E5572">VELVET BLUSH</text>
+  <text x="80" y="162" font-family="Georgia,'Times New Roman',serif" font-size="36" fill="#2A1E24">MAKEUP</text>
+</svg>

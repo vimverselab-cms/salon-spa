@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Velvet Blush avatar placeholder">
+  <defs>
+    <linearGradient id="avbg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#F8EDE8"/>
+      <stop offset="1" stop-color="#E6C9CD"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#avbg)"/>
+  <circle cx="200" cy="148" r="66" fill="#8E5572" opacity=".2"/>
+  <path d="M76 372c0-72 56-122 124-122s124 50 124 122" fill="#8E5572" opacity=".2"/>
+  <path d="M118 300V186a82 82 0 0 1 164 0v114" fill="none" stroke="#B08B55" stroke-width="1.5" opacity=".55"/>
+  <circle cx="200" cy="228" r="3" fill="#8E5572" opacity=".65"/>
+  <text x="200" y="352" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="20" letter-spacing="3" fill="#6C3E55" opacity=".65">VB</text>
+</svg>

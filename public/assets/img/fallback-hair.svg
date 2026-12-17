@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Hair styling illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F8ECE7"/><stop offset="1" stop-color="#E6C9CD"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E3C79A"/><stop offset="1" stop-color="#B08B55"/></linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <circle cx="665" cy="160" r="220" fill="#FBF7F4" opacity=".42"/>
+  <circle cx="120" cy="880" r="270" fill="#D9A7B4" opacity=".2"/>
+  <path d="M145 930V455a255 255 0 0 1 510 0v475" fill="none" stroke="url(#gold)" stroke-width="2" opacity=".6"/>
+  <path d="M175 930V460a225 225 0 0 1 450 0v470" fill="none" stroke="#8E5572" stroke-width="1" opacity=".18"/>
+  <g fill="none" stroke="#6C3E55" stroke-width="7" stroke-linecap="round" opacity=".55">
+    <path d="M305 405c-42 88-42 186 0 280"/>
+    <path d="M400 380c-26 100-26 210 0 320"/>
+    <path d="M495 405c42 88 42 186 0 280"/>
+    <path d="M345 420c-18 82-18 172 0 250" opacity=".45"/>
+    <path d="M455 420c18 82 18 172 0 250" opacity=".45"/>
+  </g>
+  <text x="80" y="120" font-family="Manrope,Arial,sans-serif" font-size="19" letter-spacing="8" fill="#8E5572">VELVET BLUSH</text>
+  <text x="80" y="162" font-family="Georgia,'Times New Roman',serif" font-size="36" fill="#2A1E24">HAIR</text>
+</svg>

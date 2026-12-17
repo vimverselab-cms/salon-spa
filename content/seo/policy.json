@@ -1,0 +1,44 @@
+{
+  "title": "Privacy, Terms, Refunds & Booking Policy — Velvet Blush",
+  "description": "Velvet Blush policies in plain language: privacy and local storage, terms of booking, refunds and cancellations, and how appointments and home service work.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?w=1200&h=630&q=80&auto=format&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Privacy, Terms, Refunds & Booking Policy — Velvet Blush",
+    "description": "Privacy and local storage, booking terms, refunds and cancellations, and how home service works at Velvet Blush.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Policies — Velvet Blush",
+    "description": "Privacy, terms, refunds and booking policy, in plain language."
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Policies — Velvet Blush",
+    "description": "Privacy, terms, refunds and booking policy for Velvet Blush salon and spa in Gulshan 1, Dhaka.",
+    "url": "https://velvetblush.com.bd/policy.html",
+    "dateModified": "2026-11-16",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "Velvet Blush",
+      "url": "https://velvetblush.com.bd/"
+    },
+    "about": [
+      "Privacy policy",
+      "Terms of service",
+      "Refund policy",
+      "Booking policy"
+    ]
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#FBF7F4\">"
+  ]
+}

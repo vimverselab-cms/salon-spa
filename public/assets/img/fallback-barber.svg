@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Men's grooming illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F1EAE4"/><stop offset="1" stop-color="#D9C7C0"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E3C79A"/><stop offset="1" stop-color="#B08B55"/></linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <circle cx="650" cy="180" r="220" fill="#FBF7F4" opacity=".46"/>
+  <circle cx="130" cy="880" r="255" fill="#D9A7B4" opacity=".12"/>
+  <path d="M145 930V455a255 255 0 0 1 510 0v475" fill="none" stroke="url(#gold)" stroke-width="2" opacity=".6"/>
+  <path d="M175 930V460a225 225 0 0 1 450 0v470" fill="none" stroke="#8E5572" stroke-width="1" opacity=".18"/>
+  <g fill="none" stroke="#6C3E55" stroke-width="6" stroke-linecap="round" opacity=".55">
+    <path d="M295 500l150 150"/>
+    <path d="M295 500c-18 18-18 46 0 64l-30 30 44 44 30-30c18 18 46 18 64 0L295 500Z"/>
+    <path d="M505 560c34 34 34 90 0 124l-60-60c34-34 26-98 60-64Z"/>
+    <path d="M420 620l-46 46" opacity=".7"/>
+  </g>
+  <text x="80" y="120" font-family="Manrope,Arial,sans-serif" font-size="19" letter-spacing="8" fill="#8E5572">VELVET BLUSH</text>
+  <text x="80" y="162" font-family="Georgia,'Times New Roman',serif" font-size="36" fill="#2A1E24">MEN</text>
+</svg>

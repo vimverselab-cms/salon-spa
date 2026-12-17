@@ -1,0 +1,18 @@
+{
+  "colors": {
+    "primary": "#8e5572",
+    "primaryContrast": "#fffdfb",
+    "background": "#fbf7f4",
+    "surface": "#fffdfb",
+    "surfaceAlt": "#f6eee9",
+    "text": "#2a1e24",
+    "muted": "#6c5862",
+    "border": "#e7d8d2"
+  },
+  "fonts": {
+    "heading": "'Italiana', 'ui-serif', 'Georgia', serif",
+    "body": "'Manrope', 'ui-sans-serif', system-ui, sans-serif"
+  },
+  "radius": "0.625rem",
+  "containerWidth": "72rem"
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Bridal & Party Packages — Velvet Blush, Gulshan Dhaka",
+  "description": "Bridal, holud, reception and party packages at Velvet Blush in Gulshan 1, Dhaka. Trial sessions, a comparison table, artist portfolio and WhatsApp booking.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1610173827043-9db50e0d8ef9?w=1200&h=630&q=80&auto=format&fit=crop&crop=faces",
+  "imageAlt": null,
+  "og": {
+    "title": "Bridal & Party Packages — Velvet Blush",
+    "description": "Holud, bridal, reception and party packages, with a daylight trial and a written timeline. Gulshan 1, Dhaka.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Bridal & Party Packages — Velvet Blush",
+    "description": "Holud, bridal, reception and party packages in Gulshan 1, Dhaka."
+  },
+  "schema": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Bridal makeup, hair and styling",
+      "serviceType": "Bridal beauty",
+      "provider": {
+        "@type": "BeautySalon",
+        "name": "Velvet Blush",
+        "telephone": "+8801817807594",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "House 42, Level 2, Road 11, Block D, Gulshan 1",
+          "addressLocality": "Dhaka",
+          "postalCode": "1212",
+          "addressCountry": "BD"
+        }
+      },
+      "areaServed": "Dhaka, Bangladesh",
+      "offers": {
+        "@type": "AggregateOffer",
+        "lowPrice": "7500",
+        "highPrice": "28500",
+        "priceCurrency": "BDT",
+        "offerCount": "4"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "When should I book my bridal package?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Thirty days ahead is comfortable; 45 days unlocks the early-bird rate and gives us time for a trial. Peak season (November–February) fills six to eight weeks ahead."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the trial session included?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The trial is an optional 60-minute session at ৳3,000, adjusted against your final package if you book within fourteen days."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you travel for the wedding day?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Our team travels anywhere inside Dhaka, and to Chattogram, Sylhet and Cox's Bazar for an outstation fee."
+          }
+        }
+      ]
+    }
+  ],
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#FBF7F4\">"
+  ]
+}

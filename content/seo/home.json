@@ -1,0 +1,108 @@
+{
+  "title": "Velvet Blush — Beauty, unhurried. Salon & Spa in Gulshan, Dhaka",
+  "description": "Velvet Blush is an unhurried salon and spa in Gulshan 1, Dhaka. Hair, skin, nails, makeup, bridal and spa rituals, booked around your day and confirmed on WhatsApp.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.unsplash.com/photo-1672794776762-18dddc72982e?w=1200&h=630&q=80&auto=format&fit=crop&crop=faces",
+  "imageAlt": null,
+  "og": {
+    "title": "Velvet Blush — Beauty, unhurried.",
+    "description": "A quiet salon and spa in Gulshan 1, Dhaka. Hair, skin, nails, bridal and spa rituals, confirmed on WhatsApp.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": "Velvet Blush — Beauty, unhurried.",
+    "description": "Salon & spa in Gulshan 1, Dhaka. Book on WhatsApp."
+  },
+  "schema": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BeautySalon",
+      "@id": "https://velvetblush.com.bd/#salon",
+      "name": "Velvet Blush",
+      "description": "An unhurried salon and spa in Gulshan 1, Dhaka for hair, skin, nails, makeup, bridal and spa rituals.",
+      "url": "https://velvetblush.com.bd/",
+      "image": "https://images.unsplash.com/photo-1672794776762-18dddc72982e?w=1200&h=900&q=80&auto=format&fit=crop",
+      "telephone": "+8801817807594",
+      "email": "hello@velvetblush.com.bd",
+      "priceRange": "৳৳",
+      "currenciesAccepted": "BDT",
+      "paymentAccepted": "Cash, bKash, Card at the salon",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "House 42, Level 2, Road 11, Block D, Gulshan 1",
+        "addressLocality": "Dhaka",
+        "postalCode": "1212",
+        "addressCountry": "BD"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 23.7806,
+        "longitude": 90.4152
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Saturday",
+            "Sunday",
+            "Monday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "10:00",
+          "closes": "20:00"
+        }
+      ],
+      "sameAs": [
+        "https://www.facebook.com/",
+        "https://www.instagram.com/",
+        "https://www.youtube.com/"
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "1200"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do I need to pay a deposit to book?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Nothing is charged on this website. You send your request on WhatsApp, our team confirms the stylist and slot, and payment happens at the salon after your service."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you come to my home?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, for hair, nails, makeup, threading, waxing and massage. Home service adds ৳500 inside our Gulshan, Banani, Baridhara, Dhanmondi and Uttara zones."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How early should I book bridal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Thirty days is comfortable, and 45 days gives you the early-bird rate. Trial sessions are best done two to three weeks before the wedding, in daylight."
+          }
+        }
+      ]
+    }
+  ],
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#FBF7F4\">"
+  ]
+}

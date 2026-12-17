@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Spa therapy illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F2ECE5"/><stop offset="1" stop-color="#DDCBC6"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E3C79A"/><stop offset="1" stop-color="#B08B55"/></linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <circle cx="650" cy="180" r="220" fill="#FBF7F4" opacity=".5"/>
+  <circle cx="140" cy="890" r="250" fill="#D9A7B4" opacity=".14"/>
+  <path d="M145 930V455a255 255 0 0 1 510 0v475" fill="none" stroke="url(#gold)" stroke-width="2" opacity=".6"/>
+  <path d="M175 930V460a225 225 0 0 1 450 0v470" fill="none" stroke="#8E5572" stroke-width="1" opacity=".18"/>
+  <g fill="none" stroke="#6C3E55" stroke-width="6" stroke-linecap="round" opacity=".55">
+    <path d="M400 655c-52-22-92-52-92-88 0-26 20-44 44-44 20 0 36 12 48 30 12-18 28-30 48-30 24 0 44 18 44 44 0 36-40 66-92 88Z"/>
+    <path d="M400 655c-30-42-74-62-120-64 10 56 52 94 120 104 68-10 110-48 120-104-46 2-90 22-120 64Z" opacity=".7"/>
+    <path d="M400 586v100" opacity=".4"/>
+    <circle cx="400" cy="455" r="10" opacity=".5"/>
+    <path d="M330 740c46 22 94 22 140 0" opacity=".4"/>
+  </g>
+  <text x="80" y="120" font-family="Manrope,Arial,sans-serif" font-size="19" letter-spacing="8" fill="#8E5572">VELVET BLUSH</text>
+  <text x="80" y="162" font-family="Georgia,'Times New Roman',serif" font-size="36" fill="#2A1E24">SPA</text>
+</svg>

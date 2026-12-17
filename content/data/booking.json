@@ -1,0 +1,369 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "No prepayment",
+  "text2": "· send your booking, a person confirms on WhatsApp",
+  "text3": "Gulshan 1, Dhaka",
+  "text4": "Open now",
+  "text5": "+880 1817 807594",
+  "image1": {
+    "src": "/assets/img/logo-light.svg",
+    "alt": "",
+    "title": null,
+    "width": 36,
+    "height": 44,
+    "loading": "lazy"
+  },
+  "image2": {
+    "src": "/assets/img/logo-dark.svg",
+    "alt": "",
+    "title": null,
+    "width": 36,
+    "height": 44,
+    "loading": "lazy"
+  },
+  "text6": "Velvet Blush",
+  "text7": "Salon & Spa",
+  "link2": {
+    "text": "Services",
+    "href": "/#services",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Bridal",
+    "href": "/bridal",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Spa",
+    "href": "/#services",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Stylists",
+    "href": "/#stylists",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Gallery",
+    "href": "/#gallery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "Offers",
+    "href": "/#offers",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link8": {
+    "text": "Book now",
+    "href": "/booking",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text8": "0",
+  "text9": "Bag",
+  "link9": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text10": "Book",
+  "text11": "Your visit",
+  "text12": "Pick a time.",
+  "text13": "We will take it from there. Your bag keeps the price and total time; the slot list only shows starts that finish before we close.",
+  "text14": "10:00 AM – 8:00 PM",
+  "text15": "Closed Tuesdays",
+  "text16": "A person confirms on WhatsApp",
+  "text17": "Your bag is empty.",
+  "text18": "Start with one treatment below, or browse the full menu. You can add more before choosing a time.",
+  "link10": {
+    "text": "Browse the menu",
+    "href": "/#services",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text19": "Start with one of these",
+  "text20": "1",
+  "text21": "Your treatments",
+  "text22": "Price and total time update as you edit.",
+  "text23": "Edit bag",
+  "link11": {
+    "text": "Add another service",
+    "href": "/#services",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text24": "Total time",
+  "text25": "0 min",
+  "text26": "2",
+  "text27": "Your stylist",
+  "text28": "Availability follows the date you choose below.",
+  "text29": "If your chosen stylist is off that day, we will offer the closest match and confirm before anything is booked.",
+  "text30": "3",
+  "text31": "Date & time",
+  "text32": "Slots respect opening hours, closed days and your total duration.",
+  "text33": "Choose a date",
+  "text34": "Next",
+  "text35": "21",
+  "text36": "days",
+  "text37": "4",
+  "text38": "Where",
+  "text39": "Salon in Gulshan 1, or at home across Dhaka.",
+  "text40": "At the salon",
+  "text41": "Gulshan 1 · every treatment available",
+  "text42": "At home",
+  "text43": "Adds",
+  "text44": "৳500",
+  "text45": "· selected Dhaka zones",
+  "text46": "Home service adds",
+  "text47": "৳500",
+  "text48": "and is available inside our Dhaka zones. Some treatments are salon-only.",
+  "text49": "Area",
+  "text50": "Choose an area",
+  "text51": "Full address",
+  "text52": "5",
+  "text53": "Your details",
+  "text54": "So we know who to expect and what to prepare.",
+  "text55": "Full name",
+  "text56": "Phone number",
+  "text57": "Notes",
+  "text58": "(optional)",
+  "text59": "Save these details for next time. They stay in this browser only.",
+  "text60": "Clear saved details",
+  "text61": "Send booking on WhatsApp",
+  "text62": "Nothing is charged or published here. By sending you agree to our",
+  "link12": {
+    "text": "terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text63": "and",
+  "link13": {
+    "text": "privacy policy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text64": ". We reply to confirm the stylist and time.",
+  "text65": "Booking ready",
+  "text66": "Your booking is in WhatsApp.",
+  "text67": "Send the message there and a person will confirm the stylist, the room and the time. Reference",
+  "link14": {
+    "text": "Open WhatsApp again",
+    "href": "#",
+    "target": "_blank",
+    "rel": "noopener",
+    "title": null
+  },
+  "text68": "Continue to home",
+  "text69": "Keep this reference if you need to call us. Nothing is confirmed until we reply.",
+  "text70": "Your booking",
+  "text71": "0",
+  "text72": "No treatments in your bag yet.",
+  "text73": "Total time",
+  "text74": "Subtotal",
+  "text75": "৳0",
+  "text76": "Home service",
+  "text77": "৳500",
+  "text78": "Total",
+  "text79": "৳0",
+  "text80": "Date",
+  "text81": "Time",
+  "text82": "Stylist",
+  "text83": "Any available",
+  "text84": "Review & send",
+  "text85": "Nothing is charged here. We confirm on WhatsApp.",
+  "link15": {
+    "text": "Questions? WhatsApp us",
+    "href": "#",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text86": "Total",
+  "text87": "৳0",
+  "text88": "0 min",
+  "text89": "0 treatments",
+  "text90": "Send booking",
+  "image3": {
+    "src": "/assets/img/logo-dark.svg",
+    "alt": "",
+    "title": null,
+    "width": 36,
+    "height": 44,
+    "loading": "lazy"
+  },
+  "text91": "Velvet Blush",
+  "text92": "Salon & Spa",
+  "text93": "An unhurried salon and spa in Gulshan 1 for hair, skin, nails, bridal and body rituals. Since",
+  "text94": "2016",
+  "text95": ", with a long memory and a light hand.",
+  "text96": "Services",
+  "link16": {
+    "text": "Hair & colour",
+    "href": "/#services",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "Skin & facials",
+    "href": "/#services",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "Nails",
+    "href": "/#services",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Bridal packages",
+    "href": "/bridal",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "Spa & massage",
+    "href": "/#services",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Memberships",
+    "href": "/#packages",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text97": "Help",
+  "link22": {
+    "text": "Booking & cancellation",
+    "href": "/policy#booking",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Refunds",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Home service",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "FAQ",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link26": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text98": "Visit",
+  "text99": "House 42, Level 2, Road 11, Block D, Gulshan 1, Dhaka 1212",
+  "text100": "+880 1817 807594",
+  "text101": "hello@velvetblush.com.bd",
+  "text102": "10:00 AM – 8:00 PM · Closed Tue",
+  "text103": "Get beauty offers on WhatsApp",
+  "text104": "01",
+  "text105": "Choose your treatments",
+  "text106": "Add services or a package to your booking bag.",
+  "text107": "02",
+  "text108": "Pick a stylist and time",
+  "text109": "Only real, open slots are shown.",
+  "text110": "03",
+  "text111": "Confirm on WhatsApp",
+  "text112": "Nothing is charged here. A person replies.",
+  "text113": "2026",
+  "text114": "Velvet Blush",
+  "text115": ". All rights reserved. Made with care in Dhaka.",
+  "link28": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "Refund",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "Booking policy",
+    "href": "/policy#booking",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text116": "Cash",
+  "text117": "bKash",
+  "text118": "Card",
+  "text119": "No online payment",
+  "link32": {
+    "text": "Back to top",
+    "href": "#top",
+    "target": null,
+    "rel": null,
+    "title": null
+  }
+}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Velvet Blush salon illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F9EFEA"/><stop offset="1" stop-color="#E8CFCB"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E3C79A"/><stop offset="1" stop-color="#B08B55"/></linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <circle cx="655" cy="170" r="230" fill="#FBF7F4" opacity=".45"/>
+  <circle cx="120" cy="890" r="265" fill="#D9A7B4" opacity=".16"/>
+  <path d="M145 930V455a255 255 0 0 1 510 0v475" fill="none" stroke="url(#gold)" stroke-width="2" opacity=".6"/>
+  <path d="M175 930V460a225 225 0 0 1 450 0v470" fill="none" stroke="#8E5572" stroke-width="1" opacity=".18"/>
+  <g fill="none" stroke="#6C3E55" stroke-width="5" opacity=".5">
+    <path d="M320 540c-26 40-26 100 0 140M400 510c-18 50-18 120 0 170M480 540c26 40 26 100 0 140"/>
+    <path d="M350 690c16 12 34 18 50 18s34-6 50-18" opacity=".65"/>
+  </g>
+  <text x="400" y="785" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="52" letter-spacing="6" fill="#8E5572" opacity=".6">VB</text>
+  <text x="80" y="120" font-family="Manrope,Arial,sans-serif" font-size="19" letter-spacing="8" fill="#8E5572">VELVET BLUSH</text>
+  <text x="80" y="162" font-family="Georgia,'Times New Roman',serif" font-size="36" fill="#2A1E24">THE SALON</text>
+</svg>

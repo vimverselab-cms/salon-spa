@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Bridal styling illustration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F9EDE7"/><stop offset="1" stop-color="#E9CBC3"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E3C79A"/><stop offset="1" stop-color="#B08B55"/></linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <circle cx="655" cy="175" r="225" fill="#FBF7F4" opacity=".45"/>
+  <circle cx="125" cy="890" r="260" fill="#D9A7B4" opacity=".18"/>
+  <path d="M145 930V455a255 255 0 0 1 510 0v475" fill="none" stroke="url(#gold)" stroke-width="2" opacity=".65"/>
+  <path d="M175 930V460a225 225 0 0 1 450 0v470" fill="none" stroke="#8E5572" stroke-width="1" opacity=".18"/>
+  <g fill="none" stroke="#6C3E55" stroke-width="6" stroke-linecap="round" opacity=".55">
+    <path d="M400 410c-62 40-98 108-98 186 0 76 44 132 98 152 54-20 98-76 98-152 0-78-36-146-98-186Z"/>
+    <path d="M400 410v338"/>
+    <path d="M325 500c-20 46-24 96-12 144M475 500c20 46 24 96 12 144" opacity=".55"/>
+    <path d="M345 380c10-34 100-34 110 0" opacity=".7"/>
+    <circle cx="400" cy="360" r="7" fill="#6C3E55" stroke="none" opacity=".6"/>
+  </g>
+  <g fill="#8E5572" opacity=".28">
+    <ellipse cx="260" cy="690" rx="16" ry="10" transform="rotate(-28 260 690)"/>
+    <ellipse cx="540" cy="650" rx="16" ry="10" transform="rotate(24 540 650)"/>
+    <ellipse cx="560" cy="760" rx="12" ry="8" transform="rotate(40 560 760)"/>
+    <ellipse cx="245" cy="790" rx="12" ry="8" transform="rotate(-42 245 790)"/>
+  </g>
+  <text x="80" y="120" font-family="Manrope,Arial,sans-serif" font-size="19" letter-spacing="8" fill="#8E5572">VELVET BLUSH</text>
+  <text x="80" y="162" font-family="Georgia,'Times New Roman',serif" font-size="36" fill="#2A1E24">BRIDAL</text>
+</svg>

@@ -1,0 +1,10 @@
+{
+  "siteName": "Velvet Blush",
+  "titleTemplate": "%s · Velvet Blush",
+  "defaultImage": "/og-default.png",
+  "defaultImageAlt": "Velvet Blush",
+  "locale": "en_US",
+  "twitterSite": null,
+  "head": [],
+  "schema": null
+}
